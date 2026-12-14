@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gravitas — Skybound Tactics</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🪐</text></svg>">
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="logo">🪐 GRAVITAS <span>SKYBOUND TACTICS</span></div>
+    <div id="turnbar" aria-label="Turn order"></div>
+    <div id="roundbox">Round <b id="round">1</b></div>
+  </header>
+  <main id="stage">
+    <div id="boardwrap">
+      <canvas id="board" width="768" height="576"></canvas>
+      <div id="overlay"></div>
+    </div>
+    <aside id="side">
+      <section id="unitcard"></section>
+      <section id="actions">
+        <button id="btn-grav" title="Invert gravity for the active unit (G)">⬆ Anti-Gravity <kbd>G</kbd></button>
+        <button id="btn-wait" title="End this unit's turn (W)">⏭ Wait <kbd>W</kbd></button>
+        <button id="btn-restart" title="Restart the battle (R)">↻ Restart <kbd>R</kbd></button>
+        <button id="btn-sound" title="Toggle sound (M)">🔊 Sound <kbd>M</kbd></button>
+      </section>
+      <section id="objective">
+        <h3>Objective</h3>
+        <p>Defeat Warlord Vex and his raiders. Cross the river and the ruin wall — or
+        <b class="cyan">invert gravity</b> and float straight over them.</p>
+        <ul class="legend">
+          <li><i class="sw move"></i> movement range</li>
+          <li><i class="sw atk"></i> attack range</li>
+          <li><i class="sw rune"></i> gravity rune — free float</li>
+          <li><i class="sw forest"></i> forest +2 DEF · <i class="sw hill"></i> hill +2 ATK</li>
+        </ul>
+      </section>
+      <section id="logwrap"><h3>Battle log</h3><div id="log"></div></section>
+      <footer>Mouse: hover &amp; click · Keys: arrow keys cursor, Enter confirm,
+      G anti-gravity, W / Space wait, R restart, M sound</footer>
+    </aside>
+  </main>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
